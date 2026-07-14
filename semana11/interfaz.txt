@@ -1,0 +1,4 @@
+La plataforma tendría una interfaz simple y fácil de usar para cualquier miembro de la comunidad. 
+En la parte superior habría un formulario para crear una nueva causa con campos de título, descripción y fecha. Debajo se mostraría una lista de causas disponibles para que los usuarios puedan leerlas y conocer su estado. Cada causa tendría un botón de “Apoyar” y un contador visible con la cantidad de apoyos recibidos. 
+También podría incluir un botón para ver más detalles y comentarios relacionados con la causa. 
+La interfaz debe ser clara, rápida y accesible desde celular o computador. Además, no debe mostrar información privada de los usuarios ni datos sensibles de la comunidad.
